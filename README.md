@@ -56,6 +56,7 @@ My assignments, labs and course projects from the BS Software Engineering degree
 
 - **Information Security:** [dictionary attack tool](semester-8/information-security/dictionary-attack-tool), a Java program that shows why common passwords are weak. [assignment 1 dictionary attack](semester-8/information-security/assignment-1-dictionary-attack.pdf)
 - **Machine Learning:** [assignment 1](semester-8/machine-learning/assignment-1.pdf), [assignment 2 naive bayes and knn](semester-8/machine-learning/assignment-2-naive-bayes-and-knn.pdf)
+- **Business Process Engineering:** [Reengineering and ERP explanation video](https://drive.google.com/file/d/1uWy-bt5UYQKfC0o77Q1la0MblS0DOWuA/view) on Google Drive
 
 ## Running the code
 
