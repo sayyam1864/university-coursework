@@ -1,6 +1,6 @@
 # Cinema Scope
 
-React course project: search movies, see trending titles, and keep a list of movies to watch and movies watched.
+React course project, built as a group: search movies, see trending titles, and keep a list of movies to watch and movies watched.
 
 ```bash
 npm install
