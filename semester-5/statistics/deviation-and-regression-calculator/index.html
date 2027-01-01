@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stats Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>Standard Deviation & Regression Calculator</h1>
+
+    <h3>Standard Deviation & Variance</h3>
+    <textarea id="numbersInput" placeholder="Input numbers, separated by commas (e.g. 10, 20, 30)"></textarea>
+    <button onclick="calculate()">Calculate</button>
+    <div class="result" id="resultArea"></div>
+
+    <hr>
+
+    <h3>Correlation & Linear Regression</h3>
+    <textarea id="xValues" placeholder="Enter the values for X (example: 1, 2, 3)"></textarea>
+    <textarea id="yValues" placeholder="Enter the values for Y (example: 1, 2, 3)"></textarea>
+    <button onclick="analyze()">Analyze</button>
+    <div class="result" id="regressionResult"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

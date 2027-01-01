@@ -1,0 +1,9 @@
+.div2 {
+    border: 1px solid gray;
+    border-radius: 20px;
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 20px;
+    margin-left: 40%;
+    margin-right: 40%;
+}

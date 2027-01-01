@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheckBox Practice</title>
+    <script src="SelectBox.js"></script>
+</head>
+<body>
+    <form name="Form">
+        <select name="items" onchange="fun(document.Form)">
+            <option value="450">Biryani</option>
+            <option value="700">BBQ</option>
+            <option value="600">Chicken Tikka</option>   
+            <option value="250">Daal</option>   
+            <option value="400">Qeema</option>  
+            <option value="200">Shahi Daal</option>
+            <option value="700">Shinwari</option>
+        </select>        
+    </form><br>
+    <textarea name="Outpu" id="O" rows="10" cols="20"></textarea><br>
+    <input type="button" name="btn" value="Bill" onclick="Bill()">&nbsp;
+    <textarea name="total" id="t" rows="1" cols="3"></textarea>
+</body>
+</html>

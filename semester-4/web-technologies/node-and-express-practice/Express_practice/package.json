@@ -1,0 +1,14 @@
+{
+  "name": "express_prj",
+  "version": "1.0.0",
+  "description": "My Express project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sayyam",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

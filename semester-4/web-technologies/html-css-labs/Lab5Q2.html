@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 5</title>
+</head>
+<style>
+    .border{
+        border: solid black 2px;
+        text-align: center;
+    }
+    .flexBox{
+        display: flex;
+    }
+    .bgColor{
+        background-color: rgb(76, 240, 249);
+    }
+</style>
+<body>
+    <div class="bgColor border">
+        <div style="padding: 10px;">BANNER</div>
+        <div class="flexBox">
+            <div class="border" style="width: 33.33%; height: 400px; border-left: 0px;">LEFT</div>
+            <div class="border" style="width: 33.33%; border-left: 0px;">CENTER</div>
+            <div class="border" style="width: 33.33%; border-left: 0px; border-right: 0px;">RIGHT</div>
+        </div>
+        <div style="padding: 10px;">FOOTER</div>
+    </div>
+</body>
+</html>

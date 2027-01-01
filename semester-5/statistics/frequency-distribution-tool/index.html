@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Frequency Distribution</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Add Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Frequency Distribution</h1>
+    <textarea id="dataInput" placeholder="Enter comma-separated numbers..."></textarea>
+    <button onclick="processData()">Calculate</button>
+
+    <div class="results">
+      <div id="sortedData"></div>
+      <div id="interval"></div>
+      <div id="frequencyTable"></div>
+      <div id="summary"></div>
+      
+      <!-- Canvas for Graph -->
+      <div>
+        <canvas id="statisticsChart" width="400" height="200"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+</head>
+<body>
+    <form name="form">
+        <p id = "T">Email</p><input type="text" name="text1"><br>
+        <p id="A">Age</p><input type="password" name="text2"><br>
+        <input type="button" value="Ok" onclick="fun(document.form)">
+    </form>
+    
+    <script>
+        function fun(f1) {
+            let email = f1.text1.value;
+            let age = f1.text2.value;
+
+            if (email === "") {
+                document.getElementById('T').innerHTML = "Email*"
+                f1.text1.focus();  // Focuses the email input
+                return;             // Exits the function if email is empty
+            }
+
+            if(age === ""){
+                document.getElementById('A').innerHTML = "Age*"
+                f1.text2.focus();
+                return;
+            }
+
+            // let num = f1.text2.value;
+            // if(num != Number){
+            //     alert("Alphabets are not allowed.")
+            //     f1.text2.focus();
+            //     return;
+            // }
+
+            if (email === "abc@gmail.com" && age == 20) {
+                alert("Good");
+                return;
+            } else {
+                alert("Invalid");
+                return;
+            }
+
+            
+            
+        }
+    </script>
+</body>
+</html>

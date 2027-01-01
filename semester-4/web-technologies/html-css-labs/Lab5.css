@@ -1,0 +1,29 @@
+/* SoHo 94 Broadway St New York, NY 1001 */
+/* 234-9876-5400 */
+/* 888-0123-4567 (Toll Free) */
+/* 1-234-567-8900 */
+/* hello@gmail.com */
+
+*{
+    font-family: Arial, sans-serif;
+}
+
+.border{
+    border: solid black 0px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    width: 25%;
+    background-color: rgb(247, 247, 247);
+}
+.flexBox{   
+    display: flex;   
+    justify-content: space-around; 
+    position: relative;
+    top: -100px;
+    z-index: 2;
+}
+
+.text{
+    color: rgb(131, 141, 141);
+}

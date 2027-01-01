@@ -1,0 +1,23 @@
+p.para1::first-line{
+    color: tomato;
+    font-size: 200%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    color: red;
+    background-color: lightgrey;
+    text-align: center;
+    box-shadow: inset;
+}
+
+h1.border{
+    border: solid white;
+    border-radius: 25px;
+}
+
+h1:hover{
+    color: rebeccapurple;
+    font-size: 300%;
+    animation-delay: 2s;
+}

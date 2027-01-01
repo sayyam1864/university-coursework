@@ -1,0 +1,17 @@
+{
+  "name": "nodejs_project",
+  "version": "1.0.0",
+  "description": "My Nodejs Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Nodejs_prj"
+  ],
+  "author": "Sayyam",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
