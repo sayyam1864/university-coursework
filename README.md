@@ -26,7 +26,7 @@ My assignments, labs and course projects from the BS Software Engineering degree
 
 - **Data Structures and Algorithms:** in its own repo, [dsa-java](https://github.com/sayyam1864/dsa-java).
 - **Web Technologies:**
-  - [Cinema Scope](semester-4/web-technologies/cinema-scope-react): React course project (group) for finding movies and keeping a watch list
+  - [Cinema Scope](semester-4/web-technologies/cinema-scope-react): React course project (group) for finding movies and keeping a watch list. The improved version has [its own repository](https://github.com/sayyam1864/cinema-scope) and a [live demo](https://cinema-scope-orpin.vercel.app)
   - [Online food delivery](semester-4/web-technologies/online-food-delivery-react): React assignment with a menu, cart and order page
   - [Zomato page](semester-4/web-technologies/zomato-clone) and [Netflix page](semester-4/web-technologies/netflix-clone): layout practice in HTML, CSS and JavaScript
   - [Restaurant website](semester-4/web-technologies/restaurant-website) (group), [HTML and CSS labs](semester-4/web-technologies/html-css-labs), [React lab](semester-4/web-technologies/react-lab-11), [React movie search](semester-4/web-technologies/react-movie-app), [Node and Express practice](semester-4/web-technologies/node-and-express-practice)
